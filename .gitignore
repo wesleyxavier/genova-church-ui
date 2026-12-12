@@ -22,3 +22,10 @@ pnpm-debug.log*
 
 worktrees/
 graphify-out/cache/
+
+# Testes do kit
+*.tgz
+next-env.d.ts
+playwright-report/
+test-results/
+*.tsbuildinfo

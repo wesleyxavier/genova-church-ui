@@ -16,7 +16,7 @@ Repositório novo. A EBD (`app/components`, `app/globals.css`) é a referência 
 
 ## Decisions
 
-1. **Código-fonte TSX, sem etapa de build.** `exports` expõe `.` e `./tokens.css`. O app usa `transpilePackages` e `@source`. Alternativa: publicar `dist/`. Rejeitada: exige build antes de cada tag e não traz ganho para apps Next.js.
+1. **Código-fonte TSX, sem etapa de build.** `exports` expõe `.` e `./tokens.css`. O app usa `transpilePackages`; o `@source` fica dentro de `tokens.css`, então o app só importa a folha. Alternativa: publicar `dist/`. Rejeitada: exige build antes de cada tag e não traz ganho para apps Next.js.
 
 2. **Tokens semânticos.** O app escreve `bg-surface`, não `bg-light-surface dark:bg-dark-surface` como a EBD. A classe `.dark` troca o valor das variáveis. Trade-off: a EBD precisa renomear classes quando migrar.
 

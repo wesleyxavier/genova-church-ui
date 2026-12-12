@@ -8,5 +8,21 @@
   "6": "ADDED Requirements",
   "7": "genova-church-ui",
   "8": "Design",
-  "9": "package.json"
+  "9": "package.json",
+  "10": "compilerOptions",
+  "11": "devDependencies",
+  "12": "devDependencies",
+  "13": "AppLayout.tsx",
+  "14": "ThemeSelector.tsx",
+  "15": "compilerOptions",
+  "16": "consumer.spec.ts",
+  "17": "layout.tsx",
+  "18": "setup.mjs",
+  "19": "tokens.test.ts",
+  "20": "page.tsx",
+  "21": "page.tsx",
+  "22": "next.config.ts",
+  "23": "eslint.config.mjs",
+  "24": "playwright.config.ts",
+  "25": "vitest.config.ts"
 }

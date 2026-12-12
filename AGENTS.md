@@ -9,13 +9,13 @@ Fonte das regras visuais: PRD `../docs/prd/genova-church.md` §3 e Spec 01 (fora
 
 ## Stack
 Biblioteca TSX sem etapa de build. React 19.3.1, Next.js 16.5.0 (`peerDependency`), TypeScript, Tailwind CSS 4.3.3, npm.
-Os apps instalam por dependência git com tag e compilam com `transpilePackages` e `@source`.
+Os apps instalam por dependência git com tag e compilam com `transpilePackages`; o `@source` fica em `src/tokens.css`.
 
 ## Comandos
 | Ação | Comando |
 | ---- | ------- |
 | Build | Não há (o app consumidor compila) |
-| Testes | A definir na implementação |
+| Testes | `npm test`, `npm run test:e2e`, `npm run typecheck`, `npm run lint` |
 | Executar | Não se aplica |
 
 ## Regras de operação
