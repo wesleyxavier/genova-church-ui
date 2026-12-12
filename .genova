@@ -1,0 +1,75 @@
+{
+    "generator":  "genova-new-project",
+    "generator_version":  "1.2.0",
+    "generated_at":  "2026-12-12",
+    "ai_model":  "claude-sonnet-5-5",
+    "backfill":  false,
+    "stack":  [
+                  "frontend"
+              ],
+    "spec_flow":  "openspec",
+    "docker":  false,
+    "hook":  true,
+    "remote_provider":  "github",
+    "decisions":  {
+                      "commit_inicial":  {
+                                             "status":  "pendente"
+                                         },
+                      "agents_md":  {
+                                        "status":  "criado"
+                                    },
+                      "graphifyignore":  {
+                                             "status":  "criado",
+                                             "blocos":  [
+                                                            "frontend",
+                                                            "_common"
+                                                        ]
+                                         },
+                      "readme":  {
+                                     "status":  "criado"
+                                 },
+                      "docker":  {
+                                     "status":  "ignorado"
+                                 },
+                      "push":  {
+                                   "status":  "pendente"
+                               },
+                      "stack":  {
+                                    "status":  "criado",
+                                    "valor":  [
+                                                  "frontend"
+                                              ]
+                                },
+                      "spec_flow":  {
+                                        "status":  "criado",
+                                        "valor":  "openspec"
+                                    },
+                      "hook":  {
+                                   "status":  "criado"
+                               },
+                      "remote_provider":  {
+                                              "status":  "pendente",
+                                              "provedor":  "github"
+                                          },
+                      "scaffold":  {
+                                       "status":  "criado",
+                                       "comando":  "package.json minimo (manual)"
+                                   },
+                      "gitignore":  {
+                                        "status":  "criado",
+                                        "blocos":  [
+                                                       "frontend",
+                                                       "_common"
+                                                   ]
+                                    },
+                      "graphify":  {
+                                       "status":  "criado",
+                                       "grafo_gerado":  true
+                                   },
+                      "git":  {
+                                  "status":  "criado",
+                                  "branch_inicial":  "main",
+                                  "develop":  "pendente"
+                              }
+                  }
+}
