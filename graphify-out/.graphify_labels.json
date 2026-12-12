@@ -24,5 +24,9 @@
   "22": "next.config.ts",
   "23": "eslint.config.mjs",
   "24": "playwright.config.ts",
-  "25": "vitest.config.ts"
+  "25": "vitest.config.ts",
+  "26": "Proposal",
+  "27": "ADDED Requirements",
+  "28": "kit-distribution Specification",
+  "29": "Design"
 }

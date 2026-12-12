@@ -43,9 +43,9 @@ Commit, push, PR, merge e tag exigem "sim" explícito do usuário a cada execuç
 
 ## 7. Release
 
-- [ ] 7.1 Levar `develop` para `main` (após autorização); verificar com os testes de 4.1 em `main`
-- [ ] 7.2 Criar e enviar a tag `v0.1.0` em `main` (após autorização); verificar com `git ls-remote --tags origin`
-- [ ] 7.3 Instalar `github:wesleyxavier/genova-church-ui#v0.1.0` em uma pasta temporária e repetir o build do consumidor
+- [x] 7.1 Levar `develop` para `main` (após autorização); verificar com os testes de 4.1 em `main`
+- [x] 7.2 Criar e enviar a tag `v0.1.0` em `main` (após autorização); verificar com `git ls-remote --tags origin`
+- [x] 7.3 Instalar `github:wesleyxavier/genova-church-ui#v0.1.0` em uma pasta temporária e repetir o build do consumidor
 
 ## Workflow follow-up
 
