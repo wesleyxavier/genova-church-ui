@@ -1,0 +1,128 @@
+/* Tokens do UI kit Genova Church (PRD base §3). Importe depois de "tailwindcss". */
+
+/* Gera as classes usadas pelos componentes do kit (caminho relativo a este arquivo). */
+@source "./";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --gc-brand: #0d4b3b;
+  --gc-on-brand: #ffffff;
+  --gc-green: #103f35;
+  --gc-on-green: #ffffff;
+  --gc-accent: #247a67;
+  --gc-accent-soft: #e7f2eb;
+  --gc-on-accent-soft: #103f35;
+  --gc-gold: #c99524;
+  --gc-gold-soft: #fff4d8;
+  --gc-on-gold-soft: #5c4308;
+  --gc-cream: #f5f5ef;
+  --gc-surface: #ffffff;
+  --gc-surface-subtle: #f0f4ef;
+  --gc-ink: #17352d;
+  --gc-muted: #52645b;
+  --gc-line: #dae3da;
+  --gc-success: #2f7d5c;
+  --gc-success-bg: #e2efe5;
+  --gc-on-success-bg: #17352d;
+  --gc-warning: #8b6713;
+  --gc-warning-bg: #fff2cf;
+  --gc-on-warning-bg: #5c4308;
+  --gc-danger: #b42318;
+  --gc-danger-bg: #fde9e7;
+  --gc-on-danger-bg: #7a160e;
+  --gc-info: #27617a;
+  --gc-info-bg: #e5f0f4;
+  --gc-on-info-bg: #163d4d;
+  --gc-focus: #75b99d;
+}
+
+.dark {
+  color-scheme: dark;
+  --gc-brand: #10231e;
+  --gc-on-brand: #f1f6f2;
+  --gc-green: #8bd5b5;
+  --gc-on-green: #0d1715;
+  --gc-accent: #8bd5b5;
+  --gc-accent-soft: #294d3e;
+  --gc-on-accent-soft: #f1f6f2;
+  --gc-gold: #e5bd55;
+  --gc-gold-soft: #3c321c;
+  --gc-on-gold-soft: #f0cb6b;
+  --gc-cream: #0d1715;
+  --gc-surface: #172722;
+  --gc-surface-subtle: #22382f;
+  --gc-ink: #f1f6f2;
+  --gc-muted: #bdcec4;
+  --gc-line: #365348;
+  --gc-success: #83d2a7;
+  --gc-success-bg: #1e3b30;
+  --gc-on-success-bg: #f1f6f2;
+  --gc-warning: #f0cb6b;
+  --gc-warning-bg: #3c321c;
+  --gc-on-warning-bg: #f1f6f2;
+  --gc-danger: #ff9d91;
+  --gc-danger-bg: #472723;
+  --gc-on-danger-bg: #f1f6f2;
+  --gc-info: #8bc9e2;
+  --gc-info-bg: #1c3641;
+  --gc-on-info-bg: #f1f6f2;
+  --gc-focus: #9bdcbc;
+}
+
+/* Espaçamento 4/8/12/16/24 px = classes 1, 2, 3, 4 e 6 da escala padrão do Tailwind. */
+@theme inline {
+  --color-brand: var(--gc-brand);
+  --color-on-brand: var(--gc-on-brand);
+  --color-green: var(--gc-green);
+  --color-on-green: var(--gc-on-green);
+  --color-accent: var(--gc-accent);
+  --color-accent-soft: var(--gc-accent-soft);
+  --color-on-accent-soft: var(--gc-on-accent-soft);
+  --color-gold: var(--gc-gold);
+  --color-gold-soft: var(--gc-gold-soft);
+  --color-on-gold-soft: var(--gc-on-gold-soft);
+  --color-cream: var(--gc-cream);
+  --color-surface: var(--gc-surface);
+  --color-surface-subtle: var(--gc-surface-subtle);
+  --color-ink: var(--gc-ink);
+  --color-muted: var(--gc-muted);
+  --color-line: var(--gc-line);
+  --color-success: var(--gc-success);
+  --color-success-bg: var(--gc-success-bg);
+  --color-on-success-bg: var(--gc-on-success-bg);
+  --color-warning: var(--gc-warning);
+  --color-warning-bg: var(--gc-warning-bg);
+  --color-on-warning-bg: var(--gc-on-warning-bg);
+  --color-danger: var(--gc-danger);
+  --color-danger-bg: var(--gc-danger-bg);
+  --color-on-danger-bg: var(--gc-on-danger-bg);
+  --color-info: var(--gc-info);
+  --color-info-bg: var(--gc-info-bg);
+  --color-on-info-bg: var(--gc-on-info-bg);
+  --color-focus: var(--gc-focus);
+
+  --radius-card: 14px;
+  --default-transition-duration: 180ms;
+
+  --font-sans: var(--font-instrument-sans, "Instrument Sans"), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-alata, "Alata"), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--gc-cream);
+    color: var(--gc-ink);
+    font-family: var(--font-sans);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
