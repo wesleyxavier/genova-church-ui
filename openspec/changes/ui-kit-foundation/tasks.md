@@ -39,7 +39,7 @@ Commit, push, PR, merge e tag exigem "sim" explícito do usuário a cada execuç
 
 ## 6. PR
 
-- [ ] 6.1 Commit final, push e PR de `feature/ui-kit-foundation` para `develop` via GitHub (após autorização)
+- [x] 6.1 Commit final, push e PR de `feature/ui-kit-foundation` para `develop` via GitHub (após autorização)
 
 ## 7. Release
 

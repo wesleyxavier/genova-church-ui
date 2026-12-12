@@ -5,13 +5,13 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1797074336.04788,
-    "ast_hash": "f1dfdac203fc7318144fdb824f349235",
+    "mtime": 1797086140.4922163,
+    "ast_hash": "5c1376fe22a6b24b08b190592eb7ca1c",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797074334.9917712,
-    "ast_hash": "235f7edcada2631fd061642ca785dabe",
+    "mtime": 1797086140.493309,
+    "ast_hash": "4090f7017860b2b7a20227471b51f918",
     "semantic_hash": ""
   },
   "openspec/changes/ui-kit-foundation/.openspec.yaml": {
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/ui-kit-foundation/specs/app-layout/spec.md": {
-    "mtime": 1797074051.0340118,
-    "ast_hash": "0705063822e28ea5405d3a1511afb205",
+    "mtime": 1797086140.4948733,
+    "ast_hash": "ca2ae73b7062890f54e8169183a7ddcc",
     "semantic_hash": ""
   },
   "openspec/changes/ui-kit-foundation/specs/kit-distribution/spec.md": {
@@ -50,8 +50,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/ui-kit-foundation/tasks.md": {
-    "mtime": 1797083790.6005304,
-    "ast_hash": "b223456ae4d115a7f30704b97c380cb9",
+    "mtime": 1797086160.9080508,
+    "ast_hash": "2a10ec372b67a1e21d3f8267ff6195d7",
     "semantic_hash": ""
   },
   "openspec/config.yaml": {
@@ -70,8 +70,8 @@
     "semantic_hash": ""
   },
   "src/AppLayout.tsx": {
-    "mtime": 1797074221.2001474,
-    "ast_hash": "fc9cbacc6d0dde96f2b5191447f71610",
+    "mtime": 1797086140.4959273,
+    "ast_hash": "d8116ebcecc2f0c755a8047b751a01ab",
     "semantic_hash": ""
   },
   "src/Button.tsx": {
@@ -175,8 +175,8 @@
     "semantic_hash": ""
   },
   "tests/unit/layout.test.tsx": {
-    "mtime": 1797074221.6415129,
-    "ast_hash": "d4067abba98977ecb6eddd58c2aa551b",
+    "mtime": 1797086140.4969707,
+    "ast_hash": "2446ce51aa9ca8c8b0eee77e7d4c2d06",
     "semantic_hash": ""
   },
   "tests/unit/theme.test.tsx": {
